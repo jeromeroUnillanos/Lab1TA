@@ -1,0 +1,10 @@
+Para compilar a salida:
+javac -cp "..\lib\h2-2.3.232.jar" -d ..\out universidad\**\*.java
+
+Ya la salida esta en la carpeta proporcionada /out
+
+para ejecutar en /src:
+java -cp "..\out;..\lib\h2-2.3.232.jar" universidad.Main
+
+Importante contar en /lib con la version correcta del .jar en los equipos de la sala.
+
